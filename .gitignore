@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pdf
+*.docx
+resume_analysis*.txt
+.venv/
